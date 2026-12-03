@@ -5,7 +5,7 @@
 - Репозиторій GitHub: https://github.com/romanyurasovkb2025-ui/web-lab-5
 - Частина 1 (статичний сайт, Root Directory `part1-vanilla`): https://web-lab-5-static-iota.vercel.app
 - Частина 2 (React-застосунок, Vite): https://lab-2-react-one-phi.vercel.app
-- Коміт зі зміною зовнішнього вигляду: _посилання на коміт_
+- Коміт зі зміною зовнішнього вигляду: https://github.com/romanyurasovkb2025-ui/web-lab-5/commit/561fd031abdaab7d870b10c9a20530f76b60c7d6
 
 ## Відповіді
 
