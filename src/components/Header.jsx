@@ -24,8 +24,8 @@ function Header({ theme, onToggleTheme }) {
           >
             {isDark ? '☀ День' : '🌙 Ніч'}
           </button>
-          <span className="rounded-full border-2 border-white/70 px-4 py-2 text-sm font-semibold uppercase tracking-widest transition hover:scale-105 hover:bg-white hover:text-brand-700">
-            Відкритий до стажування
+          <span className="rounded-full border-2 border-amber-300 bg-amber-400 px-4 py-2 text-sm font-bold uppercase tracking-widest text-slate-900 shadow-md transition hover:scale-105 hover:bg-amber-300">
+            ✓ Відкритий до стажування
           </span>
         </div>
       </div>
